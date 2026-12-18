@@ -94,3 +94,8 @@ WBase::WBase() : Application(CustomApp)
   // TODO : Initialize special structure or libraries in constructor
   // Note : most of the time, init is done during AppInit based on configuration
 }
+
+//------------------------------------------
+// Custom Application object, used by Main.cpp only through Application
+static WBase custom;
+Application &customApp = custom;
